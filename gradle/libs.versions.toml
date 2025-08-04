@@ -16,8 +16,8 @@ kotlinxSerializationCore = "1.9.0"
 
 
 [libraries]
-#androidx-material3-adaptive = { module = "androidx.compose.material3:material3-adaptive", version.ref = "material3Adaptive" }
-androidx-material3-android = { module = "androidx.compose.material3:material3-android", version.ref = "material3Adaptive" }
+androidx-material3-adaptive = { module = "androidx.compose.material3:material3-adaptive", version.ref = "material3Adaptive" }
+#androidx-material3-android = { module = "androidx.compose.material3:material3-android", version.ref = "material3Adaptive" }
 firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebaseBom" }
 firebase-database = { module = "com.google.firebase:firebase-database" }
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }

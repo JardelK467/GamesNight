@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<resources>
+    <string name = "app_name"> HiddenRole </string>
+
+    <string name = "start_game"> Start Game </string>
+    <string name = "join_game"> Join Game </string>
+</resources>

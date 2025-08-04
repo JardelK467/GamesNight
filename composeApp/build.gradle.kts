@@ -87,7 +87,6 @@ dependencies {
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.lifecycle.viewmodel)
     implementation(libs.androidx.lifecycle.runtimeCompose)
-    implementation(libs.androidx.material3.android)
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.database)
 }
